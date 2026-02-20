@@ -1,0 +1,158 @@
+.modalContainer {
+  background: white;
+  box-shadow: 0px 15px 35px 0px #676e7614;
+  border-radius: 12px;
+
+  max-width: 520px;
+  width: 100%;
+
+  margin: auto auto auto auto;
+  padding: 24px;
+
+  @media (max-width: 560px) {
+    border-radius: 0;
+    max-width: 100%;
+  }
+}
+
+.headerModal {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  line-height: 30px;
+  margin-bottom: 24px;
+}
+
+.titleModal {
+  margin: 0;
+  text-align: center;
+}
+
+.modalFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+
+  margin-top: 24px;
+}
+
+.buttonCancel {
+  border: none;
+  outline: none;
+
+  font-weight: 500;
+  line-height: 20px;
+  text-align: center;
+
+  background: transparent;
+  color: #454c52;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.buttonActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.buttonPrevCustomization {
+  border: 1px solid #676e7629;
+  background: white;
+  padding: 12px 20px;
+
+  color: #454c52;
+}
+
+.buttonNext {
+  padding: 12px 20px;
+}
+
+.total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-top: 24px;
+  margin-top: 24px;
+  border-top: 1px solid #e5e7ea;
+}
+
+.totalLabel {
+  font-weight: 500;
+  text-align: left;
+}
+
+.totalAmount {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 32px;
+  text-align: right;
+}
+
+.currency {
+  color: #9ea5ad;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+[data-theme="dark"] {
+  .modalContainer {
+    background: #17181b;
+    box-shadow: none;
+  }
+
+  .total {
+    border-top: 1px solid #53b48329;
+  }
+
+  .totalAmount {
+    color: #fafafa;
+  }
+
+  .notificationAlert {
+    box-shadow: 0px 0px 0px 4px #53b48329;
+    border-radius: 8px;
+    background: #3a3a3a;
+    border: 1px solid #53b48329;
+
+    padding: 16px;
+    margin-bottom: 24px;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .alertHeadline {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    text-align: left;
+    color: #53b483;
+  }
+
+  .alertText {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    text-align: left;
+    color: #676e76;
+  }
+
+  .buttonCancel {
+    color: #fafafa;
+  }
+}

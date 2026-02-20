@@ -1,0 +1,54 @@
+.modalWrapperCustom {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+
+  height: 100%;
+  overflow-y: auto;
+
+  display: flex;
+
+  background: #1a1d1f80;
+  padding: 35px 20px;
+
+  @media (max-width: 560px) {
+    width: 100%;
+    padding: 35px 0;
+  }
+}
+
+.modalWrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+
+  height: 100%;
+  overflow-y: auto;
+
+  display: flex;
+  background: #1a1d1f80;
+}
+
+.modalContainer {
+  margin: auto auto auto auto;
+  padding: 35px 20px;
+  width: 78%;
+  display: flex;
+  justify-content: center;
+
+  @media (max-width: 560px) {
+    width: 100%;
+    padding: 35px 0;
+  }
+}
+
+.buttonCancel:hover {
+  text-decoration: underline;
+  background: #454c52;
+}

@@ -1,0 +1,140 @@
+{
+    "display": "form",
+    "settings": {
+        "pdf": {
+            "id": "1ec0f8ee-6685-5d98-a847-26f67b67d6f0",
+            "src": "https://files.form.io/pdf/5692b91fd1028f01000407e3/file/1ec0f8ee-6685-5d98-a847-26f67b67d6f0"
+        }
+    },
+    "components": [
+        {
+            "label": "Choose Platform",
+            "optionsLabelPosition": "right",
+            "inline": true,
+            "tableView": false,
+            "values": [
+                {
+                    "label": "<i class='fa fa-playstation'></i> PS4/5",
+                    "value": "ps45"
+                },
+                {
+                    "label": "<i class='fa fa-xbox'></i> Xbox",
+                    "value": "xbox"
+                },
+                {
+                    "label": "<i class='fa fa-windows'></i> PC",
+                    "value": "pc"
+                }
+            ],
+            "validate": {
+                "required": true
+            },
+            "validateWhenHidden": false,
+            "key": "choosePlatform",
+            "type": "radio",
+            "input": true,
+            "customClass": "choose-platform-radio-group"
+        },
+        {
+            "label": "Discount Bundle",
+            "optionsLabelPosition": "right",
+            "inline": true,
+            "tableView": false,
+            "values": [
+                {
+                    "label": "<div class='radioLabelBlock'><span>SVA545</span> <span class='price-green'>+$6.99</span></div>",
+                    "value": "SVA545|6.99",
+                    "shortcut": ""
+                },
+                {
+                    "label": "<div class='radioLabelBlock'><span>SVA645</span> <span class='price-green'>+$7.99</span></div>",
+                    "value": "SVA645|7.99",
+                    "shortcut": ""
+                },
+                {
+                    "label": "<div class='radioLabelBlock'><span>SVA745</span> <span class='price-green'>+$8.99</span></div>",
+                    "value": "SVA745|8.99",
+                    "shortcut": ""
+                },
+                {
+                    "label": "<div class='radioLabelBlock'><span>SVA845</span> <span class='price-green'>+$9.99</span></div>",
+                    "value": "SVA845|9.99",
+                    "shortcut": ""
+                }
+            ],
+            "validate": {
+                "required": true
+            },
+            "validateWhenHidden": false,
+            "key": "discountBundle",
+            "type": "radio",
+            "input": true
+        },
+        {
+            "label": "Select Assault Rifles",
+            "optionsLabelPosition": "right",
+            "inline": true,
+            "tableView": false,
+            "values": [
+                {
+                    "label": "<div class='radioLabelBlock'><span>SVA549</span> <span class='price-green'>+$6.99</span></div>",
+                    "value": "SVA549|6.99",
+                    "shortcut": ""
+                },
+                {
+                    "label": "<div class='radioLabelBlock'><span>Holget 556</span> <span class='price-green'>+$8.99</span></div>",
+                    "value": "holget556|8.99",
+                    "shortcut": ""
+                },
+                {
+                    "label": "<div class='radioLabelBlock'><span>DG-56</span> <span class='price-green'>+$6.99</span></div>",
+                    "value": "DG56|6.99",
+                    "shortcut": ""
+                },
+                {
+                    "label": "<div class='radioLabelBlock'><span>RAM-7</span> <span class='price-green'>+$1.99</span></div>",
+                    "value": "RAM7|1.99",
+                    "shortcut": ""
+                },
+                {
+                    "label": "<div class='radioLabelBlock'><span>BAL-27</span> <span class='price-green'>+$6.99</span></div>",
+                    "value": "BAL27|6.99",
+                    "shortcut": ""
+                },
+                {
+                    "label": "<div class='radioLabelBlock'><span>MTZ-556</span> <span class='price-green'>+$6.99</span></div>",
+                    "value": "MTZ-556|6.99",
+                    "shortcut": ""
+                },
+                {
+                    "label": "<div class='radioLabelBlock'><span>MCW</span> <span class='price-green'>+$6.99</span></div>",
+                    "value": "MCW|6.99",
+                    "shortcut": ""
+                },
+                {
+                    "label": "<div class='radioLabelBlock'><span>FR 5.56</span> <span class='price-green'>+$6.99</span></div>",
+                    "value": "FR5.56|6.99",
+                    "shortcut": ""
+                },
+                {
+                    "label": "<div class='radioLabelBlock'><span>BP50</span> <span class='price-green'>+$6.99</span></div>",
+                    "value": "BP50|6.99",
+                    "shortcut": ""
+                },
+                {
+                    "label": "<div class='radioLabelBlock'><span>STG44</span> <span class='price-green'>+$10.00</span></div>",
+                    "value": "STG44|10.00",
+                    "shortcut": ""
+                }
+            ],
+            "validate": {
+                "required": true
+            },
+            "validateWhenHidden": false,
+            "key": "selectAssaultRifles",
+            "type": "selectboxes",
+            "input": true,
+            "inputType": "checkbox"
+        }
+    ]
+}

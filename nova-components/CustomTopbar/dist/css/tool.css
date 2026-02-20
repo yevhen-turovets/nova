@@ -1,0 +1,14 @@
+/* Nova Tool CSS */
+.notification {
+    box-shadow: unset !important;
+}
+
+.notification-unread-counter {
+    background-color: var(--primary-blue);
+    min-width: 22px;
+}
+
+.isSeller .notification-unread-counter {
+    background-color: var(--seller-color);
+}
+

@@ -1,0 +1,17 @@
+export const countriesWithPrecentage = [
+  { name: "United States", value: "US", flag: "US", precentage: 1 },
+  { name: "Canada", value: "CA", flag: "🇨🇦", precentage: 3 },
+  { name: "United Kingdom", value: "GB", flag: "🇬🇧", precentage: 60 },
+  { name: "Germany", value: "DE", flag: "🇩🇪", precentage: 20 },
+  { name: "France", value: "FR", flag: "🇫🇷", precentage: 25 },
+  { name: "Spain", value: "ES", flag: "🇪🇸", precentage: 50 },
+  { name: "Italy", value: "IT", flag: "🇮🇹", precentage: 21 },
+  { name: "Ukraine", value: "UA", flag: "🇺🇦", precentage: 14 },
+  { name: "Japan", value: "JP", flag: "🇯🇵", precentage: 10 },
+  { name: "South Korea", value: "KR", flag: "🇰🇷", precentage: 5 },
+  { name: "China", value: "CN", flag: "🇨🇳", precentage: 8 },
+  { name: "Australia", value: "AU", flag: "🇦🇺", precentage: 20 },
+  { name: "Brazil", value: "BR", flag: "🇧🇷", precentage: 28 },
+  { name: "Mexico", value: "MX", flag: "🇲🇽", precentage: 15 },
+  { name: "India", value: "IN", flag: "🇮🇳", precentage: 10 },
+];

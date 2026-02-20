@@ -1,0 +1,139 @@
+@import "bootstrap/dist/css/bootstrap.css";
+@import "@formio/js/dist/formio.full.min.css";
+@import "/src/styles/global.css";
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Britti-Sans-Bold";
+  src: url("/fonts/Britti-Sans-Bold.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Britti-Sans-Light";
+  src: url("/fonts/Britti-Sans-Light.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Britti-Sans-Medium";
+  src: url("/fonts/Britti-Sans-Medium.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Britti-Sans-Regular";
+  src: url("/fonts/Britti-Sans-Regular.otf") format("opentype");
+}
+
+:root {
+    --accent-color: rgb(12, 82, 233);
+    --accent-color-20: rgba(12, 82, 233, 0.2);
+    --accent-color-50: rgba(12, 82, 233, 0.5);
+    --accent-color-80: rgba(12, 82, 233, 0.8);
+  }
+
+html {
+    min-width: 320px;
+}
+
+body {
+  font-family: "Britti-Sans-Regular", sans-serif;
+  min-height: 100vh;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  color: #454c52;
+  background: #fafafa;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  outline: none;
+}
+
+input,
+textarea {
+  font-family: inherit;
+}
+
+p,
+label {
+  padding: 0;
+  margin: 0;
+}
+
+h4 {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #454c52;
+}
+
+h1 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 30px;
+  font-family: 'Britti-Sans-Regular';
+}
+
+h2 {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  font-family: "Britti-Sans-Medium", sans-serif;
+}
+
+h3,
+h5,
+h6 {
+  margin: 0;
+}
+
+label {
+  font-family: "Britti-Sans-Regular", sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+}
+
+[data-theme="dark"] {
+  body {
+    color: #9ea5ad;
+    background: #121212;
+  }
+
+  label {
+    color: #676e76;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: #fafafa;
+  }
+}

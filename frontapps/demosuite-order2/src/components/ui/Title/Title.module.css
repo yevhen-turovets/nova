@@ -1,0 +1,25 @@
+.title {
+  display: flex;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+.required {
+  color: #ff3b30;
+  margin-left: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 16.9px;
+}
+
+@media (max-width: 600px) {
+  .title {
+    margin-bottom: 15px;
+  }
+}
+
+[data-theme="dark"] {
+  .title {
+    color: #fafafa;
+  }
+}

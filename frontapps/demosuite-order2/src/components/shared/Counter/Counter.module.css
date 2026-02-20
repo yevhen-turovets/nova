@@ -1,0 +1,114 @@
+@keyframes scrollUp {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scrollDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.quantitySelector {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  width: 86px;
+  height: 28px;
+  background-color: #f6f7f9;
+  border: 1px solid #e5e7ea;
+  border-radius: 8px;
+  box-shadow: 0px 3px 6px 0px #676e7614;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 28px;
+  height: 28px;
+  background-color: white;
+  color: #ced2d6;
+  font-size: 16px;
+  cursor: pointer;
+  user-select: none;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.button.disabled {
+  cursor: not-allowed;
+  background-color: #e0e0e0;
+  color: #a1a1a1;
+}
+
+.button:active:not(.disabled) {
+  transform: scale(0.97);
+  box-shadow: none;
+}
+
+@media (hover: hover) {
+  .button:hover:not(.disabled) {
+    background-color: #e0e4e8;
+    color: black;
+  }
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.quantity.increasing {
+  animation: scrollUp 0.3s ease;
+}
+
+.quantity.decreasing {
+  animation: scrollDown 0.3s ease;
+}
+
+[data-theme="dark"] .quantitySelector {
+  border: 1px solid #454c52;
+  background: #454c52;
+}
+
+[data-theme="dark"] .button {
+  background: #383f45;
+  color: #ced2d6;
+  transition: all 0.2s ease;
+}
+
+@media (hover: hover) {
+  [data-theme="dark"] .button:hover:not(.disabled) {
+    background-color: #2b2f34;
+    color: white;
+  }
+}
+
+[data-theme="dark"] .quantity {
+  color: #fafafa;
+}
+
+[data-theme="dark"] .button.disabled {
+  background-color: #24292e;
+  color: #666666;
+}

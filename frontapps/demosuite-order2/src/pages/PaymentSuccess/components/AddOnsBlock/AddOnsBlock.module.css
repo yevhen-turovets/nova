@@ -1,0 +1,24 @@
+.addOnsBlock {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.addOnsBlock > div {
+    flex: 1;
+    width: 100%;
+}
+
+.addOnsContent {
+    display: flex;
+    justify-content: space-between;
+}
+
+.addOnsOptions,
+.addOnsPrice {
+  display: flex;
+  flex-direction: column;
+    text-align: end;
+    gap: 10px;
+    width: 80px;
+}

@@ -1,0 +1,92 @@
+/* Nova Field CSS */
+
+
+.custom-color {
+    position: relative;
+    appearance: none !important;
+    outline: none !important;
+    width: 44px;
+    height: 24px;
+    border-radius: 50px;
+    transition-duration: 200ms;
+}
+
+.custom-color:after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 3px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.2) !important;
+    transition-duration: 200ms;
+}
+
+.custom-color:checked {
+    box-shadow: -2px 4px 3px rgba(0, 0, 0, 0.05) !important;
+
+}
+
+.custom-color:checked:after {
+    left: 21px;
+    box-shadow: -1px 2px 1px rgba(0, 0, 0, 0.1) !important;
+    background-color: #fff !important;
+}
+
+.custom-color:checked:before {
+    box-shadow: -1px 2px 1px rgba(0, 0, 0, 0.1) !important;
+    color: #ffffff !important;
+}
+
+.custom-color:not(:checked) {
+    box-shadow: -2px 4px 3px rgba(0, 0, 0, 0.05) !important;
+    background-color: #A9B1BD !important;
+}
+
+.custom-color:not(:checked):before {
+    box-shadow: -2px 4px 3px rgba(0, 0, 0, 0.05) !important;
+
+}
+
+.custom-color:not(:checked):after {
+    box-shadow: 2px 4px 3px rgba(0, 0, 0, 0.1) !important;
+    background-color: #fff !important;
+
+}
+
+.custom-color:disabled {
+    cursor: not-allowed;
+    color: #fff !important;
+    background-color: #DADFE4 !important;
+}
+
+.custom-color:disabled:checked {
+    cursor: not-allowed;
+}
+
+.custom-color:disabled:after {
+    box-shadow: none !important;
+    background-color: #fff !important;
+
+}
+
+.custom-color:disabled:not(:checked) {
+    box-shadow: none !important;
+}
+
+.component-form-switch .field-name {
+    color: #676E76;
+}
+
+.dark .custom-color:checked:after {
+    background-color: #02102D !important;
+}
+
+.dark .custom-color:not(:checked):after {
+    background-color: #02102D !important;
+}
+
+.dark .component-form-switch .field-name {
+    color: #9EA5AD;
+}

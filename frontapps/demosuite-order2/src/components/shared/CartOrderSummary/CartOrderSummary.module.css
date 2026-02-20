@@ -1,0 +1,282 @@
+.wrapper {
+  position: relative;
+  padding: 24px;
+  max-width: 406px;
+  width: 100%;
+
+  border-radius: 12px;
+  box-shadow: 0px 1px 1px 0px #0000001f;
+
+  background: white;
+
+  @media (max-width: 1120px) {
+    max-width: 624px;
+  }
+
+  @media (max-width: 768px) {
+    max-width: 100%;
+  }
+
+  @media (max-width: 560px) {
+    border-radius: 0;
+  }
+
+  @media (min-width: 1536px) {
+    max-width: unset;
+    width: 40%;
+  }
+}
+
+.title {
+  margin-bottom: 24px;
+}
+
+.couponWrapper {
+  margin-bottom: 24px;
+}
+
+.couponInput {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 10px 14px;
+
+  border-radius: 8px;
+  border: 1px solid #676e7629;
+  box-shadow: 0px 2px 5px 0px #676e7614;
+}
+
+.couponIcon {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.couponText {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #24292e;
+}
+
+.couponCloseText {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #53b483;
+}
+
+.couponError {
+    padding-top: 4px;
+}
+
+.total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 0;
+}
+
+.totalLabel {
+  font-weight: 500;
+  text-align: left;
+}
+
+.totalAmount {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 32px;
+  text-align: right;
+}
+
+.currency {
+  color: #9ea5ad;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.buttonContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.backButton {
+  background: white;
+  color: var(--accent-color);
+}
+
+.nextButton {
+    margin-top: 12px;
+    margin-bottom: 24px;
+}
+
+.stickyBtn {
+    position: fixed;
+    bottom: 24px;
+    right: 0;
+    margin-inline: 44px;
+    width: calc(100vw - 88px);
+
+    @media (max-width: 560px) {
+        bottom: 0;
+        margin-inline: 24px;
+        width: calc(100vw - 48px);
+    }
+}
+
+.stickyModalBtn {
+    bottom: 36px;
+    left: 50%;
+    margin-inline: 0;
+    width: calc(78% - 48px - 40px);
+    transform: translateX(-50%);
+
+    @media (max-width: 560px) {
+        width: calc(100% - 48px);
+    }
+}
+
+.disabledBtn{
+    margin-top: 12px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.stickyButtons {
+    position: sticky;
+    bottom: 0;
+    padding-bottom: 20px;
+    background: linear-gradient(0deg, rgba(255,255,255,1) 0%, rgba(255,255,255,0.9822522759103641) 47%, rgba(255,255,255,0) 100%);
+}
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 24px;
+
+  border-bottom: 1px solid #e5e7ea;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.subtotal {
+  color: #9ea5ad;
+  font-family: 'Britti-Sans-Light';
+}
+
+.subtotalValue {
+  font-weight: 500;
+  color: #454C52;
+}
+
+.subtotalValue.green {
+  color: #53b483;
+}
+
+.taxBlock {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  line-height: 14px;
+  flex: 1;
+  padding-right: 12px;
+}
+
+.selectField {
+  padding: 6px 12px;
+  height: 32px;
+  white-space: nowrap;
+
+  font-size: 14px;
+}
+
+.couponInputForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.addBtn {
+  width: 80px;
+  height: 30px;
+  font-size: 12px;
+}
+
+.terms {
+  margin-top: 12px;
+  display: flex;
+  align-items: flex-start;
+  font-family: 'Britti-Sans-Light';
+}
+
+.productList {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #e5e7ea;
+}
+
+.etaBlock {
+  display: flex;
+  gap: 8px;
+}
+
+.link {
+    text-decoration: underline;
+}
+
+[data-theme="dark"] {
+  .wrapper {
+    background: #17181b;
+    box-shadow: 0px 2px 5px 0px #676e7614;
+  }
+
+  .stickyButtons {
+    background: linear-gradient(180deg, rgba(23,24,27,1) 0%, rgba(23,24,27,1) 25%, rgba(23,24,27,1) 100%);
+  }
+
+  .totalAmount {
+    color: #fafafa;
+  }
+
+  .summary {
+    border-bottom: 1px solid #24292e;
+  }
+
+  .backButton {
+    background: transparent;
+    border: 1px solid #9ea5ad;
+  }
+
+  .couponInput {
+    border: 1px solid #fafafa;
+  }
+
+  .couponText {
+    color: #fafafa;
+  }
+
+  .subtotalValue {
+    color: #fafafa;
+  }
+  .subtotalValue.green {
+    color: #53b483;
+  }
+}

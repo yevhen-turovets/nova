@@ -1,0 +1,14 @@
+nav {
+    display: flex; /* Set display to flex */
+    justify-content: center; /* Center the items */
+}
+
+nav .flex {
+    display: flex; /* Ensure the inner flex container remains flex */
+    justify-content: center; /* Center its contents */
+    width: auto; /* Optional: Adjust the width as needed */
+}
+
+nav .text-xs {
+    display: none; /* Hide the span element */
+}

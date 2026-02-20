@@ -1,0 +1,207 @@
+{
+    "name": "laravel/laravel",
+    "type": "project",
+    "description": "The skeleton application for the Laravel framework.",
+    "keywords": [
+        "laravel",
+        "framework"
+    ],
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "ably/ably-php": "^1.1",
+        "ably/laravel-broadcaster": "^1.0",
+        "barryvdh/laravel-dompdf": "^3.0",
+        "drobee/nova-sluggable": "^1.2",
+        "ebess/advanced-nova-media-library": "^4.2",
+        "ferdiunal/nova-editable-field": "^1.0",
+        "formfeed-uk/nova-resource-cards": "^1.1",
+        "illuminate/broadcasting": "*",
+        "laravel/framework": "^11.9",
+        "laravel/nova": "^4.33.1",
+        "laravel/reverb": "^1.0",
+        "laravel/sanctum": "^4.0",
+        "laravel/telescope": "^5.2",
+        "laravel/tinker": "^2.9",
+        "demosuite/expand-collapse-field": "@dev",
+        "norman-huth/nova-menu": "^1.8",
+        "optimistdigital/nova-settings": "^5.2",
+        "outl1ne/nova-settings": "^5.2",
+        "phpmailer/phpmailer": "^6.9",
+        "pusher/pusher-php-server": "^7.2",
+        "sereny/nova-permissions": "^1.6",
+        "spatie/laravel-medialibrary": "^11.9",
+        "stevebauman/location": "^7.4",
+        "symfony/http-client": "^7.1",
+        "symfony/mailgun-mailer": "^7.1",
+        "vendor/custom-buttons": "@dev",
+        "vendor/manage-order": "@dev",
+        "vendor/tabs-filter": "@dev",
+        "webdeva/chat-component": "@dev",
+        "webdeva/custom-pagination-tools": "@dev",
+        "webdeva/custom-title": "@dev",
+        "webdeva/custom-topbar": "@dev",
+        "webdeva/form-io": "@dev",
+        "webdeva/nova-tabs": "@dev",
+        "webdeva/recent-orders": "@dev",
+        "webdeva/revenue-card": "@dev",
+        "webdeva/row-field": "@dev",
+        "webdeva/sales-data": "@dev",
+        "webdeva/sales-overview": "@dev",
+        "webdeva/switch": "@dev",
+        "webdeva/xcard": "@dev",
+        "webdeva/custom-select": "@dev",
+        "vendor/invite-member": "@dev",
+        "webdeva/email-content-preview": "@dev"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.23",
+        "laravel/pint": "^1.13",
+        "laravel/sail": "^1.26",
+        "mockery/mockery": "^1.6",
+        "norman-huth/nova-assets-changer": "^1.2",
+        "nunomaduro/collision": "^8.0",
+        "phpunit/phpunit": "^11.0.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/",
+            "webdeva\\SalesOverview\\": "nova-components/SalesOverview/src/",
+            "Webdeva\\SalesData\\": "nova-components/SalesData/src/",
+            "Webdeva\\RevenueCard\\": "nova-components/RevenueCard/src/",
+            "Webdeva\\RecentOrders\\": "nova-components/RecentOrders/src/",
+            "Webdeva\\CustomTopbar\\": "nova-components/CustomTopbar/src/",
+            "Webdeva\\Xcard\\": "nova-components/Xcard/src/",
+            "Webdeva\\CustomPaginationTools\\": "nova-components/CustomPaginationTools/src/",
+            "Webdeva\\ChatComponent\\": "nova-components/ChatComponent/src/",
+            "Webdeva\\Switch\\": "nova-components/Switch/src/",
+            "Webdeva\\RowField\\": "nova-components/RowField/src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-assets --ansi --force"
+        ],
+        "post-root-package-install": [
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi",
+            "@php -r \"file_exists('database/database.sqlite') || touch('database/database.sqlite');\"",
+            "@php artisan migrate --graceful --ansi"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "repositories": {
+        "nova": {
+            "type": "composer",
+            "url": "https://nova.laravel.com"
+        },
+        "0": {
+            "type": "path",
+            "url": "./nova-components/ExpandCollapseField"
+        },
+        "2": {
+            "type": "path",
+            "url": "./nova-components/SalesOverview"
+        },
+        "sales-data": {
+            "type": "path",
+            "url": "./nova-components/SalesData"
+        },
+        "revenue-card": {
+            "type": "path",
+            "url": "./nova-components/RevenueCard"
+        },
+        "recent-orders": {
+            "type": "path",
+            "url": "./nova-components/RecentOrders"
+        },
+        "3": {
+            "type": "path",
+            "url": "./nova-components/CustomTopbar"
+        },
+        "x-card": {
+            "type": "path",
+            "url": "./nova-components/Xcard"
+        },
+        "custom-nova-tabs": {
+            "type": "path",
+            "url": "./nova-components/webdeva-nova-tabs"
+        },
+        "4": {
+            "type": "path",
+            "url": "./nova-components/CustomPaginationTools"
+        },
+        "chat-component": {
+            "type": "path",
+            "url": "./nova-components/ChatComponent"
+        },
+        "5": {
+            "type": "path",
+            "url": "./nova-components/ManageOrder"
+        },
+        "6": {
+            "type": "path",
+            "url": "./nova-components/Switch"
+        },
+        "7": {
+            "type": "path",
+            "url": "./nova-components/CustomTitle"
+        },
+        "8": {
+            "type": "path",
+            "url": "./nova-components/RowField"
+        },
+        "10": {
+            "type": "path",
+            "url": "./nova-components/TabsFilter"
+        },
+        "11": {
+            "type": "path",
+            "url": "./nova-components/CustomButtons"
+        },
+        "12": {
+            "type": "path",
+            "url": "./nova-components/FormIo"
+        },
+        "13": {
+            "type": "path",
+            "url": "./nova-components/CustomSelect"
+        },
+        "14": {
+            "type": "path",
+            "url": "./nova-components/InviteMember"
+        },
+        "15": {
+            "type": "path",
+            "url": "./nova-components/EmailContentPreview"
+        }
+    }
+}

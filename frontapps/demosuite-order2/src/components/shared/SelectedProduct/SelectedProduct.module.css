@@ -1,0 +1,151 @@
+.wrapper {
+  padding: 24px;
+  max-width: 406px;
+  width: 100%;
+
+  border-radius: 12px;
+  box-shadow: 0px 1px 1px 0px #0000001f;
+
+  background: white;
+
+  @media (max-width: 1120px) {
+    max-width: 624px;
+  }
+
+  @media (max-width: 768px) {
+    max-width: 100%;
+  }
+
+  @media (max-width: 560px) {
+    box-shadow: 0px -1px 1px 0px #0000001f;
+    padding: 20px 20px 0 20px;
+    border-radius: 0;
+  }
+
+  @media (min-width: 1536px) {
+    max-width: unset;
+    width: 40%;
+  }
+}
+
+.title {
+  margin-bottom: 24px;
+}
+
+.addOnsTitle {
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.addOnsContainer {
+  padding-bottom: 24px;
+  border-bottom: 1px solid #3c42571f;
+}
+
+.addOnsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.addOnItem {
+  font-family: 'Britti-Sans-Light', sans-serif;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.addOnName {
+    text-transform: capitalize;
+}
+
+.addOnPrice,
+.progressDiscount {
+  font-family: 'Britti-Sans-Regular', sans-serif;
+  font-weight: 500;
+  color: #53b483;
+}
+
+.addOnAmount {
+  font-family: 'Britti-Sans-Regular', sans-serif;
+}
+
+.total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 24px 0;
+
+  @media (max-width: 560px) {
+    padding-bottom: 0;
+  }
+}
+
+.totalLabel {
+  font-weight: 500;
+}
+
+.totalAmount {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 32px;
+  text-align: right;
+}
+
+.currency {
+  color: #9ea5ad;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.buttonContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.backButton {
+  background: white;
+  color: var(--accent-color);
+}
+
+[data-theme="dark"] {
+  .wrapper {
+    background: #17181b;
+    box-shadow: 0px 2px 5px 0px #676e7614;
+  }
+
+  .subtotalValue {
+    color: #fafafa;
+  }
+
+  .totalAmount {
+    color: #fafafa;
+  }
+
+  .addOnsTitle {
+    color: #fafafa;
+  }
+
+  .summary {
+    border-top: 1px solid #24292e;
+    border-bottom: 1px solid #24292e;
+  }
+
+  .backButton {
+    background: transparent;
+    border: 1px solid #9ea5ad;
+  }
+}

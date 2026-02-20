@@ -1,0 +1,228 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #fff;
+    padding: 20px;
+    width: 250px;
+    height: calc(100vh - 92px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-right: 1px solid #e7e7e7;
+}
+
+.sidebar a {
+    display: block;
+    color: #333;
+    padding: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #eff5ff;
+    color: #3490dc;
+    border-radius: 8px;
+}
+
+.sidebar .menu-heading {
+    font-size: 12px;
+    color: #777;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Main Dashboard Layout */
+.dashboard {
+    padding: 30px;
+    margin-left: 250px; /* Space for sidebar */
+    background-color: #f5f6fa;
+}
+
+/* Dashboard Cards */
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+.card h4 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #777;
+}
+
+.card .stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.card .stats .value {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.card .stats .percentage {
+    color: #28a745;
+    font-weight: bold;
+}
+
+/* Revenue Graph */
+.graph-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.graph-container h4 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.graph-container canvas {
+    width: 100%;
+    height: 300px;
+}
+
+/* Recent Orders Table */
+.table-container {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.table-container table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-container th, .table-container td {
+    padding: 15px;
+    border-bottom: 1px solid #e7e7e7;
+    text-align: left;
+}
+
+.table-container th {
+    background-color: #f9fafc;
+    font-weight: bold;
+}
+
+.table-container tr:last-child td {
+    border-bottom: none;
+}
+
+.table-container td {
+    font-size: 14px;
+}
+
+.table-container .status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.status.complete {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.status.pending {
+    background-color: #ffc107;
+    color: #fff;
+}
+
+.status.cancelled {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+/* Buttons */
+.btn {
+    background-color: #3490dc;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #2779bd;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 20px;
+    border-bottom: 1px solid #e7e7e7;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: fixed;
+    width: calc(100% - 250px); /* Adjust for sidebar */
+    top: 0;
+    z-index: 1000;
+}
+
+.header .user-info {
+    display: flex;
+    align-items: center;
+}
+
+.header .user-info img {
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.header .user-info .name {
+    font-weight: bold;
+    color: #333;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 60px;
+        overflow: hidden;
+    }
+
+    .sidebar a {
+        text-align: center;       font-size: 12px;
+    }
+
+    .dashboard {
+        margin-left: 60px;
+    }
+
+    .header {
+        width: calc(100% - 60px);
+    }
+}
+.text-gray-500{
+    color:#dc3545 !important;
+}

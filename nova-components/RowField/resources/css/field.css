@@ -1,0 +1,31 @@
+/* Nova Field CSS */
+
+.component-form-row-field .component-default-field {
+    flex: 1;
+}
+
+.component-form-row-field .component-default-field {
+    flex-direction: column;
+}
+
+.component-form-row-field .component-default-field div {
+    width: 100%;
+}
+
+.component-form-row-field > .fields .component-form-label {
+    margin-bottom: 8px !important;
+    color: #454C52 !important;
+}
+
+.component-form-row-field .component-default-field {
+    padding: 0;
+}
+
+.without-labels .component-form-label {
+    display: none;
+}
+
+
+.component-form-row-field > div:nth-child(2) .component-form-label > span:nth-child(2) {
+    display: none;
+}

@@ -1,0 +1,41 @@
+.notFound {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: calc(100vh - 66px);
+  text-align: center;
+}
+
+.notFound h1 {
+  text-transform: capitalize;
+  font-size: 30px;
+  margin: 32px;
+  margin-top: 0;
+}
+
+.notFound p {
+  max-width: 40%;
+  line-height: 1.2em;
+  margin-bottom: 24px;
+  font-size: 16px;
+}
+
+.icon {
+    margin-bottom: 32px;
+}
+
+.button {
+  text-transform: capitalize;
+  max-width: 250px;
+}
+
+@media (max-width: 460px) {
+  .notFound h1 {
+    font-size: 24px;
+  }
+
+  .notFound p {
+    font-size: 16px;
+  }
+}

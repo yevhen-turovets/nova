@@ -1,0 +1,425 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 5%;
+
+    width: 90%;
+    max-width: 1177px;
+    overflow: visible;
+    height: calc(100vh - 80px - 65px);
+
+    margin: 40px auto;
+}
+
+.firstBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    height: 100%;
+    overflow: visible;
+    flex: 1;
+    min-width: 55%;
+    max-width: 55%;
+}
+
+.mainBlock {
+    border-radius: 12px;
+    box-shadow: 0px 1px 1px 0px #0000001f;
+    overflow: scroll;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        gap: 36px;
+    }
+
+    .firstBlock {
+        max-width: 100%;
+        min-width: 100%;
+    }
+}
+
+@media (max-width: 1024px) {
+    .firstBlock {
+        max-width: 75%;
+    }
+    .container  {
+        height: 100%;
+        margin-bottom: 64px;
+    }
+}
+
+.wrapper {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    border-radius: 12px;
+    background: white;
+}
+
+.title {
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 44px;
+    letter-spacing: -0.02em;
+    margin-bottom: 32px;
+}
+
+.title::after {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 64px;
+    height: 4px;
+    background-color: #454c52;
+}
+
+.blockTitle {
+    margin: 0;
+    padding-bottom: 24px;
+}
+
+.generalData {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 20px;
+    column-gap: 10%;
+
+    @media (max-width: 560px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.generalDataItem {
+    display: flex;
+    justify-content: space-between;
+}
+.generalDataItem .dataTitle {
+    padding-right: 4px;
+}
+.generalDataItem .dataValue {
+    text-align: end;
+}
+
+.dataTitle,
+.addOnsTitle {
+    text-transform: capitalize;
+}
+
+.addOnsAmount {
+    display: flex;
+    gap: 4px;
+}
+
+.addOnsAmount span {
+    font-family: "Britti-Sans-Regular", sans-serif;
+}
+
+.dataValue {
+    font-family: 'Britti-Sans-light';
+    font-weight: 600;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+}
+
+.line {
+    width: 100%;
+    height: 1px;
+    background-color: #3c42571f;
+}
+
+.userName {
+    text-transform: capitalize;
+}
+
+.orderInfo {
+    margin-bottom: 48px;
+}
+
+.orderDetails p {
+    font-weight: 500;
+    line-height: 20px;
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+.orderId {
+    font-weight: 600;
+    line-height: 16.9px;
+    color: var(--accent-color);
+    margin-left: 12px;
+}
+
+.orderStatus {
+    display: inline-block;
+    background: #d9f9e6;
+    border-radius: 16px;
+    padding: 2px 8px;
+    margin-left: 12px;
+    color: #2f9461;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 18px;
+    text-transform: capitalize;
+}
+
+.tableHeader {
+    background-color: #f6f8fb;
+    border-bottom: 1px solid #3c42571f;
+    border-radius: 8px 8px 0 0;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-weight: 600;
+
+    padding: 14px 16px;
+}
+
+.tableTitle {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 24px;
+    text-align: left;
+}
+
+.orderTable {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.orderTable td {
+    padding-bottom: 20px;
+    text-align: left;
+}
+
+.orderTable td:first-child {
+    font-family: "Britti-Sans-Light", sans-serif;
+    color: #9ea5ad;
+    width: 70%;
+}
+
+.orderTable td:last-child {
+    text-align: end;
+    width: 30%;
+}
+
+.orderTable td a {
+    text-decoration: underline;
+}
+
+.orderTable tr:last-child td {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.orderTable td.totalTitle {
+    font-family: "Britti-Sans-Regular", sans-serif;
+    color: #454c52;
+}
+
+.total {
+    display: flex;
+    justify-content: end;
+    gap: 8px;
+}
+
+.totalCurrency {
+    color: #9ea5ad;
+}
+
+.totalAmount {
+    font-family: "Britti-Sans-Regular", sans-serif;
+    font-size: 24px;
+    color: #53b483;
+}
+
+.actionButton {
+    display: flex;
+    gap: 26px;
+
+    @media (max-width: 560px) {
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+
+.invoiceButton {
+    display: flex;
+    gap: 8px;
+}
+
+.invoiceButton a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    gap: 4px;
+}
+
+.cancellationButton {
+    border: 1px solid #676e7629;
+    background: white;
+
+    color: var(--accent-color);
+}
+
+.addOns {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.addOnsBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.addOnsField {
+    display: flex;
+    justify-content: space-between;
+}
+.addOnsField > div:first-child {
+    width: 30%;
+}
+.addOnsField .addOnsItems {
+    width: 60%;
+}
+
+.addOnsItems {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.addOnsInfo {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.addOnsOptions,
+.addOnsPrice {
+    text-align: end;
+    text-wrap: nowrap;
+}
+
+.addOnsPrice {
+    width: 30%;
+    min-width: 70px;
+}
+
+.addOnsOptions {
+    display: block;
+    width: 70%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-family: "Britti-Sans-Light", sans-serif;
+    text-transform: capitalize;
+}
+
+.green {
+    color: #53b483 !important;
+}
+
+.chatButton {
+    height: 64px;
+    width: 64px;
+    position: fixed;
+    bottom: 24px;
+    right: 32px;
+    background-color: var(--accent-color);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fafafa;
+}
+
+.chatBtnIcon {
+    margin-right: 2px;
+}
+
+.absoluteChat {
+    position: fixed;
+    height: 60vh;
+    width: 40vw;
+    bottom: 24px;
+    right: 28px;
+}
+
+@media (max-width: 768px) {
+    .orderTable th {
+        padding: 12px;
+    }
+
+    .absoluteChat {
+        width: 55vw;
+    }
+}
+
+@media (max-width: 560px) {
+    .orderInfo,
+    .orderTable th,
+    .orderTable td {
+        font-size: 13px;
+    }
+
+    .title {
+        font-size: 28px;
+    }
+
+    .orderInfo {
+        margin-bottom: 24px;
+    }
+}
+
+[data-theme="dark"] {
+    .wrapper {
+        background: #17181b;
+        box-shadow: 0px 2px 5px 0px #676e7614;
+    }
+
+    .tableHeader {
+        background-color: #24292e !important;
+        color: white !important;
+    }
+
+    .title::after {
+        background-color: #fafafa;
+    }
+
+    .orderStatus {
+        background-color: #2f9461;
+        color: #d9f9e6;
+    }
+
+    .cancellationButton {
+        background: transparent;
+        border: 1px solid #9ea5ad;
+    }
+
+    .chatButton {
+        color: #17181b;
+    }
+
+    .generalDataItem .dataValue,
+    .orderTable tr td:last-child,
+    .orderTable td.totalTitle {
+        color: white;
+    }
+}

@@ -1,0 +1,313 @@
+.wrapper {
+    padding: 40px;
+
+    max-width: 680px;
+    width: 100%;
+
+    border-radius: 12px;
+    box-shadow: 0px 1px 1px 0px #0000001f;
+
+    background: white;
+
+    margin: 40px auto;
+
+    @media (max-width: 768px) {
+        width: 90%;
+        padding: 20px;
+        margin: 40px auto;
+    }
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.wrapperModal {
+    padding: 24px 24px 24px 24px;
+    border-radius: 12px;
+    background: white;
+}
+
+.successContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.successImg {
+    margin-bottom: 32px;
+}
+
+.title {
+    font-size: 30px;
+    letter-spacing: -0.02em;
+    text-align: center;
+
+    margin-bottom: 10px;
+}
+
+.sutTitle {
+    font-size: 12px;
+    line-height: 20px;
+}
+
+.generalData {
+    display: flex;
+    gap: 24px;
+}
+
+.blockTitle {
+    margin: 0;
+    padding-bottom: 24px;
+}
+
+.generalColomn {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.generalDataItem {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.line {
+    width: 100%;
+    height: 1px;
+    background-color: #3c42571f;
+}
+
+.dataTitle {
+    text-transform: capitalize;
+}
+
+.dataValue {
+    font-family: 'Britti-Sans-light';
+    font-weight: 600;
+    text-align: end;
+}
+
+.tableHeader {
+    background-color: #f6f8fb;
+    border-bottom: 1px solid #3c42571f;
+    border-radius: 8px 8px 0 0;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-weight: 600;
+
+    padding: 14px 16px;
+}
+
+.tableTitle {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 24px;
+    text-align: left;
+}
+
+.orderTable {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.orderTable td {
+    padding-bottom: 20px;
+    text-align: left;
+}
+
+
+.orderTable td:first-child {
+    font-family: "Britti-Sans-Light", sans-serif;
+    color: #9ea5ad;
+    width: 70%;
+}
+
+.orderTable td:last-child {
+    text-align: end;
+    width: 30%;
+}
+
+.orderTable td a {
+    text-decoration: underline;
+}
+
+.orderTable tr:last-child td {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.continueBtn {
+    max-width: 300px;
+    margin-top: 24px;
+}
+
+.green {
+    color: #53b483 !important;
+}
+
+.orderTable td.totalTitle {
+    font-family: "Britti-Sans-Regular", sans-serif;
+    color: #454c52;
+}
+
+.total {
+    display: flex;
+    justify-content: end;
+    gap: 8px;
+}
+
+.totalCurrency {
+    font-family: "Britti-Sans-Light", sans-serif;
+    color: #9ea5ad;
+}
+
+.totalAmount {
+    font-family: "Britti-Sans-Regular", sans-serif;
+    font-size: 24px;
+    color: #53b483;
+}
+
+.addOns {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.addOnsBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.addOnsField {
+    display: flex;
+    justify-content: space-between;
+}
+.addOnsField > div:first-child {
+    width: 30%;
+}
+.addOnsField .addOnsItems {
+    width: 60%;
+}
+
+.addOnsItems {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.addOnsInfo {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.addOnsOptions,
+.addOnsPrice {
+    text-align: end;
+    text-wrap: nowrap;
+}
+
+.addOnsPrice {
+    width: 30%;
+    min-width: 70px;
+}
+
+.addOnsOptions {
+    display: block;
+    width: 70%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-family: "Britti-Sans-Light", sans-serif;
+    text-transform: capitalize;
+}
+
+
+@media (max-width: 768px) {
+    .generalData {
+        flex-direction: column;
+        font-size: 16px;
+    }
+
+    .successImg {
+        width: 20%;
+        margin-bottom: 15px;
+    }
+
+    .title {
+        font-size: 24px;
+        line-height: 28px;
+    }
+
+    /* .line {
+        display: none;
+    } */
+
+    .tableHeader {
+        padding: 12px;
+    }
+
+    /* .orderTable th,
+    .orderTable td {
+        padding: 12px;
+    } */
+
+    .generalDataItem {
+        flex-direction: row;
+        width: 100%;
+    }
+
+    .dataValue,
+    .dataTitle {
+        width: 50%;
+    }
+}
+
+@media (max-width: 560px) {
+    .successContainer {
+        margin-bottom: 40px;
+    }
+
+    .generalData {
+        font-size: 13px;
+        gap: 8px;
+        margin-bottom: 40px;
+    }
+
+    .orderTable th,
+    .orderTable td {
+        font-size: 13px;
+    }
+}
+
+[data-theme="dark"] {
+    .wrapper {
+        background: #17181b;
+        box-shadow: 0px 2px 5px 0px #676e7614;
+    }
+
+    .tableHeader {
+        background-color: #24292e !important;
+        border-bottom: 1px solid #eaeaea;
+        color: white !important;
+    }
+
+    .dataValue,
+    .totalCurrency,
+    .totalTitle {
+        color: white !important;
+    }
+
+    .orderTable tr td:last-child,
+    .orderTable td.totalTitle {
+        color: white;
+    }
+}

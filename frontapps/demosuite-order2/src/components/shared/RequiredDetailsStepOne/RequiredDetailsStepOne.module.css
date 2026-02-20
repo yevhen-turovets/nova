@@ -1,0 +1,23 @@
+.form {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.flexBlock {
+  display: flex;
+  gap: 24px;
+
+  @media (max-width: 560px) {
+    flex-direction: column;
+  }
+}
+
+.button {
+  max-width: 135px;
+
+  @media (max-width: 768px) {
+    max-width: 100%;
+  }
+}

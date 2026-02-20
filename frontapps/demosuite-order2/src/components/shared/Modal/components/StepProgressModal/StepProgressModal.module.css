@@ -1,0 +1,45 @@
+.steps {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 36px;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  width: 100%;
+}
+
+.stepLine {
+  height: 8px;
+  background: #f6f7f9;
+  border-radius: 4px;
+}
+
+.stepTitle {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #9ea5ad;
+  text-align: left;
+}
+
+.activeStep {
+  .stepLine {
+    background: var(--accent-color) !important;
+  }
+
+  .stepTitle {
+    color: var(--accent-color);
+  }
+}
+
+[data-theme="dark"] {
+    .stepLine {
+        background: #9ea5ad;
+    }
+}

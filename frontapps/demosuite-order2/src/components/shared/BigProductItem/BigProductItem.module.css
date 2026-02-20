@@ -1,0 +1,156 @@
+.productCard {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+
+    width: 100%;
+
+    @media (max-width: 560px) {
+        gap: 12px;
+    }
+}
+
+.productImageBlock {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+    width: 88px;
+    height: 88px;
+    border-radius: 8px;
+
+    @media (max-width: 560px) {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+.productImageDefault {
+    background: linear-gradient(225deg, #fe7c47 6.25%, #ea2f81 93.75%);
+}
+
+.productInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+}
+
+.topRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 4px;
+}
+
+.productName {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    text-align: left;
+}
+
+.productPrice {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    text-align: right;
+    color: #53b483;
+}
+
+.addOns {
+    padding-bottom: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-family: "Britti-Sans-Light", sans-serif;
+}
+
+.addOnsBlock {
+    display: flex;
+    justify-content: space-between;
+}
+
+.addOnsPrice {
+    font-family: "Britti-Sans-Regular", sans-serif;
+}
+.addOnsTitle {
+    text-transform: capitalize;
+}
+
+.bottomRow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 12px;
+}
+
+.oldPrice {
+    font-family: 'Britti-Sans-Light';
+    color: #53b483;
+}
+
+.status {
+    font-weight: 500;
+    color: #53b483;
+}
+
+.limited_stock {
+    color: #e9a23b;
+}
+
+.line {
+    width: 1px;
+    height: 12px;
+    background: #ced2d6;
+}
+
+.actionsWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.actionCounter {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.orderLimit {
+    font-family: "Britti-Sans-Light", sans-serif;
+    font-size: 12px;
+    color: #9ea5ad;
+}
+
+.actionBlock {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.actionItem {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    cursor: pointer;
+
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+.actionText {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: #9ea5ad;
+}
+
+[data-theme="dark"] {
+    .productName {
+        color: #fafafa;
+    }
+}

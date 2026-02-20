@@ -1,0 +1,495 @@
+:root {
+    --primary-dark: #17181B;
+    --dark-sidebar: #121212;
+    --dark-header: black;
+    --dark-card: #24292E;
+    --grey-50: #FAFAFA;
+    --grey-700: #454C52;
+}
+
+html.dark div[dusk="content"] {
+    background-color: #17181B;
+    color: #9EA5AD; /* Dark mode text color (text-gray-400) */
+}
+
+.dark [dusk="content"] > div:nth-child(2) {
+    background-color: #17181B;
+}
+
+.dark [dusk="content"] > div:nth-child(1) {
+    background-color: #121212;
+}
+
+.dark button[type="submit"]:focus,
+.dark button[type="button"]:focus {
+    box-shadow: none;
+}
+
+
+.dark .user-profile-drop-down a {
+    color: white !important;
+}
+
+.dark .arrowRight {
+    color: #007AFF;
+}
+
+.dark .isActive span {
+    color: #007AFF;
+}
+
+.dark .isActive svg {
+    color: #007AFF !important;
+}
+
+.dark .isActive.isSeller svg {
+    color: #D41F79 !important;
+}
+
+.dark nav[per-page] .flex {
+    background-color: #1f2937;
+}
+
+.dark nav[per-page] button {
+    color: #9ca3af;
+}
+
+.dark nav[per-page] button:hover:not(:disabled):not(.bg-gray-50) {
+    background-color: #374151;
+}
+
+.dark .prose p {
+    color: #94A3B8 !important;
+}
+
+.dark .link-default:focus {
+    --tw-ring-color: none;
+}
+
+.dark nav[per-page] button.bg-gray-50 {
+    background-color: #0C52E9;
+    color: white !important;
+}
+
+.dark .resource-team-members nav[per-page] button.bg-gray-50 {
+    background-color: var(--seller-color);
+}
+
+.dark .component-form-label span:first-child, .dark .component-panel-item > div:first-child span, .dark .label-icon svg {
+    color: #9EA5AD;
+}
+
+.dark form[data-form-unique-id] .form-input:not([disabled]) {
+    color: white;
+    background-color: var(--dark-card) !important;
+}
+
+.dark .form-control:disabled,
+.dark .form-control[data-disabled] {
+    background-color: #3d3f41;
+}
+
+.dark .component-repeater-row > div:last-child {
+    border-color: #383F45 !important;
+}
+.dark .component-repeater-row {
+    background-color: var(--dark-card);
+    border-color: #383F45;
+    border-radius: 8px;
+}
+.dark .component-repeater-row > div {
+    background-color: transparent;
+}
+
+.dark .component-form-repeater-field > div:nth-child(2) > div > div {
+    color: white !important;
+}
+
+.dark .component-form-repeater-field > div:last-child > div:last-child > div {
+    background-color: var(--dark-card);
+    border-color: #383F45;
+}
+
+.dark .form-select svg {
+    color: #0C52E9;
+}
+
+.dark .component-default-field {
+    border-color: #383F45;
+}
+
+.dark button[dusk='update-button'], .dark button[dusk='create-button'], .dark button[dusk="create-and-add-another-button"], .dark .component-create-resource-button {
+    color: #FFFFFF;
+}
+
+.dark button[dusk='update-button']:hover, .dark button[dusk='create-button']:hover, .dark button[dusk="create-and-add-another-button"]:hover, .dark .component-create-resource-button:hover {
+    color: #FFFFFF;
+}
+
+.dark button[dusk='cancel-update-button'], .dark button[dusk='cancel-create-button'] {
+    background: #383F45;
+    color: #FFFFFF;
+}
+
+.dark button[dusk='cancel-update-button']:hover, .dark button[dusk='cancel-create-button']:hover {
+    background: rgb(56, 63, 69, 0.8) !important;
+}
+
+.dark .component-drop-zone div[role='button'] {
+    background-color: var(--dark-card);
+}
+
+.dark .upload-label-default {
+    color: #676E76;
+}
+
+.dark .component-drop-zone div[role="button"]:hover {
+    background: var(--dark-sidebar);
+}
+
+.dark .component-detail .component-card, .dark .component-update .component-card, .dark .component-create .component-card {
+    background-color: inherit;
+}
+
+.dark input[dusk="search-input"] {
+    background-color: var(--dark-card);
+    color: #FAFAFA;
+}
+
+.dark input[dusk="search-input"]::placeholder {
+    color: #FAFAFA;
+}
+
+.dark .component-index .component-card {
+    background-color: var(--dark-card) !important;
+}
+
+table, tbody, thead, tr, td {
+    background-color: inherit;
+}
+
+.dark .component-pagination-links > div {
+    background-color: inherit !important;
+}
+
+.dark table[dusk="resource-table"] th span {
+    color: #9EA5AD !important;
+}
+
+.dark table[dusk="resource-table"] tbody {
+    color: var(--grey-50) !important;
+}
+
+/* .dark table[dusk="resource-table"] td a, .dark table[dusk="resource-table"] td span {
+    color: inherit !important;
+} */
+
+.dark .component-index-select-field.status-badge,
+.dark .component-index-select-field.status-grey,
+.dark .component-index-select-field.status-payment_in_progress,
+.dark .component-index-select-field.status-processing,
+.dak .component-index-select-field.status-transaction_waiting_approval {
+    background-color: #454C52;
+    color: #FAFAFA;
+}
+
+
+.dark .component-index-select-field.status-payment_not_initiated,
+.dark .component-index-select-field.status-new,
+.dark .component-index-select-field.status-auto_processing,
+.dark .component-index-select-field.status-needs_customer_input,
+.dark .component-index-select-field.status-transaction_pending {
+    color: #FAFAFA;
+    background-color: #c8811a;
+}
+
+.dark .component-index-select-field.status-payment_failure,
+.dark .component-index-select-field.status-draft,
+.dark .component-index-select-field.status-canceled_by_customer,
+.dark .component-index-select-field.status-canceled_by_store,
+.dark .component-index-select-field.status-cancelled,
+.dark .component-index-select-field.status-transaction_canceled {
+    color: #FAFAFA;
+    background-color: #cd3636;
+}
+
+.dark .component-index-select-field.status-completed,
+.dark .component-index-select-field.status-done,
+.dark .component-index-select-field.status-active,
+.dark .component-index-select-field.status-transaction_done {
+    color: #FAFAFA;
+    background-color: #2f9461;
+}
+
+.dark .component-index-select-field.status-blue {
+    color: #FAFAFA;
+    background: var(--blue-700);
+}
+
+.dark .component-index-select-field.status-blue::before,
+.dark .component-index-select-field.status-grey::before,
+.dark .component-index-select-field.status-active ::before,
+.dark .component-index-select-field.status-payment_failure ::before,
+.dark .component-index-select-field.status-canceled_by_customer ::before,
+.dark .component-index-select-field.status-payment_not_initiated ::before,
+.dark .component-index-select-field.status-new ::before,
+.dark .component-index-select-field.status-cancelled ::before,
+.dark .component-index-select-field.status-canceled_by_store ::before,
+.dark .component-index-select-field.status-payment_in_progress ::before,
+.dark .component-index-select-field.status-processing ::before,
+.dark .component-index-select-field.status-auto_processing ::before,
+.dark .component-index-select-field.status-needs_customer_input ::before,
+.dark .component-index-select-field.status-done ::before,
+.dark .component-index-select-field.status-completed ::before,
+.dark .component-index-select-field.status-draft ::before {
+    background-color: #E5E7EA;
+}
+
+
+.dark .component-form-boolean-field div[role="checkbox"] span, .dark .component-resource-table div[role="checkbox"] span, .dark .component-trashed-checkbox input {
+    color: #FFFFFF !important;
+    background-color: var(--dark-card) !important;
+    box-shadow: none !important;
+}
+
+.dark .component-form-boolean-field div[role="checkbox"][checkedvalue="true"] span, .dark .component-resource-table div[role="checkbox"][checkedvalue="true"] span,
+.dark .component-trashed-checkbox input:checked {
+    background-color: var(--primary-blue) !important;
+    border: 2px solid #0C52E9 !important;
+}
+
+.dark trix-editor {
+    background-color: var(--dark-card);
+}
+
+.dark .component-filter-container, .dark .component-filter-container select {
+    background-color: var(--primary-dark);
+    color: white;
+}
+
+.dark .component-pagination-links button[dusk="first"] {
+    border-radius: 8px 0 0 8px;
+}
+
+.dark .component-pagination-links button[dusk="last"] {
+    border-radius: 0 8px 8px 0;
+}
+
+.dark .component-inertia-link, .component-action-dropdown,
+.dark .component-detail-relationship-panel .component-resource-table button,
+.dark .component-detail-text-field > div:nth-child(2) p,
+.dark .component-detail-id-field > div:nth-child(2) p,
+.dark .component-detail-select-field > div:nth-child(2) p,
+.dark .component-form-permission-checkboxes > :last-child,
+.dark .component-detail-permission-checkboxes > :last-child > .grid,
+.dark .component-dropdown button {
+    color: white;
+}
+
+.dark .component-detail-relationship-panel .component-card {
+    background-color: var(--dark-card);
+}
+
+.dark .sidebar .isActive {
+    background-color: var(--dark-card);
+}
+
+.dark div[dusk$="dropdown"] {
+    background-color: var(--dark-card) !important;
+
+}
+
+.dark td .component-badge {
+    background-color: inherit !important;
+    box-shadow: none !important;
+}
+
+.dark .upload-validation-rules {
+    color: #9EA5AD;
+}
+
+.resource-customisation-forms .dark button[dusk='cancel-update-button'] {
+    position: relative !important;
+    top: -87px;
+    left: 898px;
+    height: 40px;
+}
+
+.dark .component-index-select-field.status-disabled {
+    background-color: #454C52;
+    color: #E5E7EA;
+    position: relative;
+    border-radius: 16px;
+    font-size: 12px;
+    padding: 2px 8px;
+    padding-left: 16px;
+}
+
+.dark .component-index-select-field.status-disabled ::before {
+    background-color: #F6FEF9;
+}
+
+.dark .component-index-select-field.status-enabled {
+    background-color: #2F9461;
+    color: #B8F1D2;
+    position: relative;
+    border-radius: 16px;
+    font-size: 12px;
+    padding: 2px 8px;
+    padding-left: 16px;
+}
+
+.dark .component-index-select-field.status-enabled ::before {
+    background-color: #F6FEF9;
+}
+
+.dark .resource-categories table[dusk="resource-table"] a.edit_btn {
+    color: #fafafa !important;
+}
+
+.dark a[dusk$="edit-button"] > span > span:before, .dark a[dusk="edit-resource-button"] > span:before {
+    background-image: url('/icons/edit-resource-btn-white.svg');
+}
+
+.dark a[dusk$="edit-button"], .dark a[dusk="edit-resource-button"], .dark .component-detail-panel .component-dropdown button {
+    /* background-color: inherit !important; */
+    color: white;
+}
+
+.dark .component-icon-arrow {
+    color: var(--primary-blue);
+}
+
+.dark .custom-scrollbar::-webkit-scrollbar-track {
+    background: var(--dark-header);
+}
+
+.dark .custom-scrollbar::-webkit-scrollbar {
+    width: 10px;
+    height: 8px;
+}
+
+.dark .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: var(--dark-card);
+    border-radius: 20px;
+}
+
+.dark [dusk="resource-table"] tbody tr,
+.dark [dusk="resource-table"] thead tr {
+    background-color: var(--dark-card);
+    border-color: inherit !important;
+}
+
+.dark [dusk="resource-table"] tbody tr:hover {
+    background-color: #383F45;
+}
+
+.dark div[dusk="team-members-index-component"] .component-create-resource-button {
+    display: none !important;
+}
+
+.dark div[dusk="team-members-index-component"] [dusk="search-input"]:focus {
+    outline: 3px solid var(--seller-color) !important;
+}
+
+.dark .resource-categories tr.has-parent-category > ::after,
+.dark .resource-categories tr.has-parent-category.depth-2::after,
+.dark .resource-categories tr.has-parent-category:not(.has-subcategories).depth-2 > ::after,
+.dark .resource-email-templates tr.has-parent-category > ::after,
+.dark .resource-email-templates tr.has-parent-category.depth-2::after,
+.dark .resource-email-templates tr.has-parent-category:not(.has-subcategories).depth-2 > ::after {
+    border-color: #414950;
+}
+
+.dark .resource-categories tbody tr:hover,
+.dark .resource-email-templates tbody tr:hover {
+    background-color: #383F45 !important;
+}
+
+.dark td.open-subcategories:first-child span a,
+.dark .resource-categories tbody tr:hover a,
+.dark .resource-email-templates tbody tr:hover a,
+.dark td.open-subcategories:first-child span a span {
+    color: #3474ff;
+}
+
+.dark .has-subcategories td:first-child button path{
+    fill: #E5E7EA;
+}
+.dark .has-subcategories td:first-child button rect {
+    fill: rgb(103, 110, 118);
+}
+
+.dark .resource-team-members button[dusk="create-and-add-another-button"],
+.dark .resource-team-members button[dusk="create-button"],
+.dark .resource-team-members button[dusk="update-button"] {
+    background-color: var(--seller-color) !important;
+}
+
+.dark .resource-team-members button[dusk="create-and-add-another-button"]:hover,
+.dark .resource-team-members button[dusk="create-button"]:hover,
+.dark .resource-team-members button[dusk="update-button"]:hover {
+    background-color: #c5126b !important;
+}
+
+.dark .resource-team-members .upload-label {
+    color: var(--seller-color) !important;
+}
+
+.dark .component-index input[dusk="search-input"]::placeholder {
+    color: #9ea5ad;
+}
+
+.dark .component-index input[dusk="search-input"] {
+    border: 1px solid var(--dark-card);;
+}
+
+.dark .product-all {
+    border-color: #4B5563 !important;
+    background-color: #24292E;
+    color: #FFFFFF !important;
+    box-shadow: none !important;
+}
+
+.dark .product-all:checked {
+    background-color: var(--primary-blue) !important;
+    border: 2px solid #0C52E9 !important;
+}
+
+.dark .out_of_stock {
+    color: #fafafa;
+    background-color: #cd3636;
+}
+
+.dark .out_of_stock::before,
+.dark .preorder::before,
+.dark .in_stock::before {
+    background-color: #E5E7EA;
+}
+
+.dark .preorder {
+    color: #fafafa;
+    background: var(--blue-700);
+}
+
+.dark .in_stock {
+    color: #fafafa;
+    background-color: #2f9461;
+}
+
+.dark [aria-label="Delete"] svg,
+.dark [aria-label="View"] svg {
+    color: #fafafa;
+}
+
+.dark .blockButton + div svg {
+    color: #FAFAFA;
+}
+
+.dark .component-card div[dusk="loading-view"] {
+    background-color: rgba(36, 41, 46, 0.75);
+}
+
+.dark .component-dropdown button:hover, td .component-inertia-link:hover {
+    color: white !important;
+}

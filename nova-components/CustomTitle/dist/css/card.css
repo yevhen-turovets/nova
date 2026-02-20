@@ -1,0 +1,27 @@
+/* Nova Card CSS */
+.custom-title {
+    font-size: 30px;
+    font-weight: 600;
+    color: #454C52;
+    font-family: "Inter", sans-serif !important;
+    line-height: 38px;
+}
+
+.custom-subtitle {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #9EA5AD !important;
+}
+
+
+.resource-cards {
+    margin-bottom: 32px;
+}
+
+.resource-cards.resource-seller-order-overview,
+.resource-cards.resource-seller-balance {
+    margin-bottom: 12px;
+}
+
+
+

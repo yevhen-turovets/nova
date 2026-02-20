@@ -1,0 +1,113 @@
+.productImageBlock {
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-width: 60px;
+  min-height: 60px;
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+}
+
+.productImageDefault {
+  background: linear-gradient(225deg, #fe7c47 6.25%, #ea2f81 93.75%);
+}
+
+.productImage {
+  border-radius: 8px;
+}
+
+.counter {
+  border-radius: 50%;
+  border: 1px solid #e5e7ea;
+  background: #f6f7f9;
+
+  position: absolute;
+  width: 24px;
+  height: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  top: -10px;
+  right: -10px;
+
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+}
+
+.product {
+  display: flex;
+  justify-content: space-between;
+
+  @media (max-width: 560px) {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+.productInfo {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.productDetails {
+  margin-top: 3px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.productName {
+  font-weight: 500;
+  text-align: left;
+}
+
+.productDescription {
+  color: #9ea5ad;
+  font-family: 'Britti-Sans-Light';
+}
+
+.productPrice {
+  font-weight: 500;
+  text-align: right;
+  color: #53b483;
+}
+
+.counterBlock {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  @media (max-width: 560px) {
+    flex-direction: row-reverse;
+    align-items: center;
+  }
+}
+
+.rightBorder {
+  border-right: 1px solid #e5e7ea;
+}
+
+.leftBorder {
+  border-left: 1px solid #e5e7ea;
+}
+
+[data-theme="dark"] {
+  .productName {
+    color: #fafafa;
+  }
+
+  .counter {
+    background: #454c52;
+    border: none;
+    color: #ffffff;
+  }
+}

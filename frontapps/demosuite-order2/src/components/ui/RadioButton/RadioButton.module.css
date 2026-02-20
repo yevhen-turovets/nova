@@ -1,0 +1,72 @@
+.radioLabel {
+  display: flex;
+  cursor: pointer;
+}
+
+.radioInput {
+  position: absolute;
+  opacity: 0;
+}
+
+.customRadio {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1px solid #676e7629;
+  background: white;
+  display: inline-block;
+  position: relative;
+  margin-right: 12px;
+  transition: background-color 0.3s ease;
+}
+
+.customRadio::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 16px;
+  height: 16px;
+  background-color: var(--accent-color);
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  transition: transform 0.3s ease;
+}
+
+.customRadio::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  background-color: white;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: background-color 0.3s ease;
+}
+
+.radioInput:checked + .customRadio::before {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.radioInput:checked + .customRadio {
+  border-color: var(--accent-color);
+}
+
+.radioInput:checked + .customRadio::after {
+  background-color: white;
+}
+
+.radioTextWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.radioPrice {
+  margin-left: auto;
+  font-weight: 500;
+  color: #53b483;
+}

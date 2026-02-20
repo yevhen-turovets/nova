@@ -1,0 +1,151 @@
+.wrapperButton {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.deliveryMethods {
+  display: flex;
+  gap: 16px;
+  padding: 24px 0;
+
+  @media (max-width: 560px) {
+    flex-direction: column;
+  }
+}
+
+.deliveryMethodCard {
+  box-shadow: 0px 2px 5px 0px #676e7614;
+  border: 1px solid #676e7629;
+  background: #ffffff;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  padding: 12px;
+  border-radius: 12px;
+
+  width: 100%;
+  height: 105px;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.deliveryMethodCard:hover {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 10px var(--accent-color-20);
+  /* box-shadow: 0px 0px 10px rgba(0, 82, 233, 0.2); */
+}
+
+.selected {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 10px var(--accent-color-20);
+  /* box-shadow: 0px 0px 10px rgba(0, 82, 233, 0.2); */
+}
+
+.methodInfo {
+  margin-bottom: 12px;
+}
+
+.methodTitle {
+  font-weight: 600;
+  text-align: left;
+  color: #454c52;
+}
+
+.methodTimes {
+  color: #9ea5ad;
+}
+
+.methodPrice {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #1a1d1f;
+}
+
+.radioSelected {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+
+  width: 16px;
+  height: 16px;
+
+  border-radius: 50%;
+  background-color: var(--accent-color);
+}
+
+.radioSelected::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 6px;
+  height: 6px;
+
+  background: white;
+  border-radius: 50%;
+}
+
+.selected .methodPrice {
+  color: var(--accent-color);
+}
+
+.button {
+  max-width: 135px;
+
+  @media (max-width: 768px) {
+    max-width: 100%;
+  }
+}
+
+[data-theme="dark"] {
+  .deliveryMethodCard {
+    background: transparent;
+    border: 1px solid #24292E;
+    box-shadow: none;
+    color: #e0e0e0;
+  }
+
+  .deliveryMethodCard:hover {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 10px var(--accent-color-20);
+
+    /* box-shadow: 0px 0px 10px rgba(12, 82, 233, 0.2); */
+  }
+
+  .selected {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 10px var(--accent-color-20);
+
+    /* box-shadow: 0px 0px 10px rgba(12, 82, 233, 0.2); */
+  }
+
+  .methodTitle {
+    color: #e0e0e0;
+  }
+
+  .methodTimes {
+    color: #9ea5ad;
+  }
+
+  .methodPrice {
+    color: #e0e0e0;
+  }
+
+  .selected .methodPrice {
+    color: var(--accent-color);
+  }
+
+  .radioSelected {
+    background-color: var(--accent-color);
+  }
+
+  .radioSelected::after {
+    background: white;
+  }
+}

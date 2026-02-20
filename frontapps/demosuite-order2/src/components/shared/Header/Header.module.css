@@ -1,0 +1,68 @@
+.header {
+    border-bottom: 1px solid #e5e7ea;
+}
+
+.headerInner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 0 auto;
+
+    max-width: 1440px;
+    padding: 16px 80px 16px 56px;
+    width: 100%;
+
+    @media (max-width: 768px) {
+        padding: 16px 20px 16px 20px;
+    }
+}
+
+.goBack {
+    cursor: pointer;
+}
+
+.logoWrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.brandLogo {
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.logoText {
+    font-weight: bold;
+}
+
+.logoSection {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.themeBlock {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.themeText {
+    color: #9ea5ad;
+    font-family: 'Britti-Sans-Light';
+
+    @media (max-width: 560px) {
+        display: none;
+    }
+}
+
+[data-theme="dark"] {
+    .header {
+        background: #000000;
+        border-bottom: 1px solid #24292e;
+    }
+}

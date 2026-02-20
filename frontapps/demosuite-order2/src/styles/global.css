@@ -1,0 +1,755 @@
+.form-radio.radio {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  /* grid-template-columns: repeat(2, 190px); */
+  gap: 12px 24px;
+
+  @media (max-width: 560px) {
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
+
+  @media (min-width: 1536px) {
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 12px 36px;
+  }
+}
+
+.formio-hidden {
+    display: none;
+}
+
+.formio-form > .formio-component:not(:first-child)  {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid #E5E7EA;
+}
+
+.formio-component-tabs .card {
+    border: none;
+}
+
+.formio-component-tabs .card-header {
+    background-color: transparent;
+    padding-bottom: 0;
+    padding-inline: 0;
+}
+.formio-component-tabs .card-header .card-header-tabs {
+    margin: 0;
+}
+.formio-component-tabs .card-body {
+    padding: 24px 0 0 0;
+}
+
+.formio-component-tabs .nav-tabs .nav-link {
+    color: #454c52;
+}
+.formio-component-tabs .nav-tabs .nav-link.active {
+    color: var(--accent-color);
+
+    background-color: transparent;
+    border: 1px solid transparent;
+}
+.formio-component-tabs .nav-tabs .nav-item {
+    position: relative;
+}
+.formio-component-tabs .nav-tabs .nav-item::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+}
+.formio-component-tabs .nav-tabs .nav-item.active::after {
+    height: 2px;
+    background-color: var(--accent-color);
+    border-top-left-radius: 2px;
+    border-top-right-radius: 2px;
+
+    transition: all 0.3s ease-in-out;
+}
+
+.nav-tabs .nav-link:hover {
+    border: 1px solid transparent;
+}
+
+.form-check {
+    min-height: min-content;
+    margin-bottom: 0;
+}
+
+.formio-component-selectboxes .form-check-label,
+.formio-component-radio .form-check-label {
+    display: flex;
+    gap: 12px;
+}
+
+.formio-component-selectboxes .form-check-label > span,
+.formio-component-radio .form-check-label > span {
+    width: 100%
+}
+
+input.form-check-input[checked="true"] {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.card .tab-pane .form-group:not(:last-child) {
+  margin-bottom: 24px;
+}
+
+.radio-box-group.has-error .form-check-inline {
+  border: 1px solid #f3414166 ;
+}
+
+.formio-component-choosePlatform .form-check-inline,
+.radio-box-group .form-check-inline,
+.formio-component-chooseLobby .form-check-inline {
+  display: flex;
+  margin-right: 0;
+  align-items: center;
+  border: 1px solid #e5e7ea;
+  border-radius: 8px;
+
+  @media (max-width: 560px) {
+    justify-content: center;
+  }
+}
+
+.formio-component .btn {
+    border-radius: 8px;
+    border: 1px solid var(--accent-color);
+    background-color: var(--accent-color);
+    padding: 9px 14px;
+}
+.formio-component .btn:hover {
+    color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+    background-color: #ffffff;
+}
+
+.formio-component-choosePlatform .form-check-inline.radio-selected,
+.radio-box-group .form-check-inline.radio-selected,
+.formio-component-chooseLobby .form-check-inline.radio-selected {
+  background-color: var(--accent-color);
+  border: 1px solid var(--accent-color);
+  color: #ffffff;
+}
+
+.formio-component-choosePlatform .form-check-inline:hover,
+.radio-box-group .form-check-inline:hover,
+.custom-number-wrapper .custom-content:hover,
+.formio-component-chooseLobby .form-check-inline:hover {
+  border: 1px solid var(--accent-color);
+  box-shadow: 0 0 6px var(--accent-color-80);
+}
+
+.form-check-input {
+  margin: 0;
+  height: 16px;
+  width: 16px;
+}
+
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.25rem var(--accent-color-20);
+  border-color: transparent;
+}
+
+.col-form-label {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  text-align: left;
+  color: #454c52;
+  padding: 0;
+  margin-bottom: 12px;
+}
+
+.choices__button {
+  display: none;
+}
+
+.formio-error-wrapper .field-required:after {
+  color: #f34141;
+}
+
+.form-check-input,
+.form-control {
+    box-shadow: 0 2px 5px 0 rgba(103, 110, 118, 0.08), 0 0 0 1px rgba(103, 110, 118, 0.16), 0 1px 1px 0 rgba(0, 0, 0, 0.12);
+    border: none;
+}
+
+.form-control {
+  font-family: "Britti-Sans-Light", sans-serif;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+.form-control::placeholder {
+    color: #9ea5ad;
+}
+
+.form-control:focus {
+    box-shadow: 0 2px 5px 0 rgba(103, 110, 118, 0.08), 0 0 0 1px rgba(103, 110, 118, 0.16), 0 1px 1px 0 rgba(0, 0, 0, 0.12);
+}
+
+.form-control.is-invalid {
+  border: 1px solid #f3414166 !important;
+  box-shadow: 0px 2px 5px 0px #0b080814;
+}
+
+.custom-number-wrapper .form-control.is-invalid {
+    background-image: none;
+}
+
+.form-control.selection {
+  height: 44px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  padding: 10px 14px;
+
+  transition: all 0.2s;
+}
+
+.choices.form-group.formio-choices {
+    overflow: visible;
+}
+
+.form-group.is-focused .selection {
+  border-radius: 6px 6px 0 0;
+}
+
+.formio-error-wrapper {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+}
+
+.formio-error-wrapper .formio-errors .error {
+  color: #f34141;
+}
+
+.radioLabelBlock {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.price-green {
+  color: #53b483;
+  width: fit-content !important;
+}
+
+.disount-radio-group {
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e5e7ea;
+}
+
+.choose-platform-radio-group .form-radio.radio,
+.radio-box-group .form-radio.radio,
+.choose-lobby-radio-group .form-radio.radio {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 0;
+
+  @media (max-width: 560px) {
+    flex-direction: column;
+  }
+}
+
+.choose-platform-radio-group input[type="radio"],
+.radio-box-group input[type="radio"],
+.radio-box-group input[type="checkbox"],
+.choose-lobby-radio-group input[type="radio"] {
+  display: none;
+}
+
+.choose-platform-radio-group label > span,
+.radio-box-group label > span,
+.choose-lobby-radio-group label span {
+  font-family: "Britti-Sans-Regular", sans-serif;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  padding: 12px 20px;
+}
+
+.choose-platform-radio-group .fa,
+.choose-lobby-radio-group .fa {
+  display: block;
+  width: 18px;
+  height: 18px;
+}
+
+.fa-playstation {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18px' height='18px' viewBox='0 0 24 24'%3E%3Cpath fill='%23454c52' d='M22.585 17.011c-.43.543-1.483.93-1.483.93l-7.832 2.817V18.68l5.764-2.057c.654-.234.754-.566.223-.74s-1.492-.125-2.147.111l-3.84 1.354v-2.155l.221-.076s1.11-.393 2.67-.566c1.561-.172 3.472.024 4.972.593c1.69.535 1.88 1.323 1.452 1.866m-8.57-3.537V8.162c0-.624-.115-1.198-.7-1.36c-.447-.144-.725.272-.725.895V21l-3.583-1.139V4c1.523.283 3.743.953 4.936 1.355c3.035 1.043 4.064 2.342 4.064 5.267c0 2.851-1.758 3.932-3.992 2.852m-11.583 4.99c-1.736-.49-2.025-1.51-1.234-2.097c.731-.542 1.975-.95 1.975-.95l5.138-1.83v2.086l-3.698 1.325c-.653.234-.753.566-.223.74c.532.175 1.493.125 2.147-.11l1.774-.644v1.865l-.354.06c-1.774.29-3.663.169-5.525-.445'/%3E%3C/svg%3E");
+}
+.formio-component-choosePlatform
+  .form-check-inline.radio-selected
+  .fa-playstation {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18px' height='18px' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M22.585 17.011c-.43.543-1.483.93-1.483.93l-7.832 2.817V18.68l5.764-2.057c.654-.234.754-.566.223-.74s-1.492-.125-2.147.111l-3.84 1.354v-2.155l.221-.076s1.11-.393 2.67-.566c1.561-.172 3.472.024 4.972.593c1.69.535 1.88 1.323 1.452 1.866m-8.57-3.537V8.162c0-.624-.115-1.198-.7-1.36c-.447-.144-.725.272-.725.895V21l-3.583-1.139V4c1.523.283 3.743.953 4.936 1.355c3.035 1.043 4.064 2.342 4.064 5.267c0 2.851-1.758 3.932-3.992 2.852m-11.583 4.99c-1.736-.49-2.025-1.51-1.234-2.097c.731-.542 1.975-.95 1.975-.95l5.138-1.83v2.086l-3.698 1.325c-.653.234-.753.566-.223.74c.532.175 1.493.125 2.147-.11l1.774-.644v1.865l-.354.06c-1.774.29-3.663.169-5.525-.445'/%3E%3C/svg%3E");
+}
+
+.fa-xbox {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18px' height='18px' viewBox='0 0 24 24'%3E%3Cg fill='none'%3E%3Cpath d='m12.594 23.258l-.012.002l-.071.035l-.02.004l-.014-.004l-.071-.036q-.016-.004-.024.006l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.016-.018m.264-.113l-.014.002l-.184.093l-.01.01l-.003.011l.018.43l.005.012l.008.008l.201.092q.019.005.029-.008l.004-.014l-.034-.614q-.005-.019-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.003-.011l.018-.43l-.003-.012l-.01-.01z'/%3E%3Cpath fill='%23454c52' d='M12 9.235c2.907 2.946 4.956 6.4 6.668 10.217A9.96 9.96 0 0 1 12 22a9.96 9.96 0 0 1-6.668-2.548C7.044 15.635 9.092 12.181 12 9.235M5.509 4.393a28 28 0 0 1 5.033 3.472c-2.886 2.934-4.96 6.314-6.667 9.966A9.95 9.95 0 0 1 2 12a9.98 9.98 0 0 1 3.509-7.607m12.982 0A9.98 9.98 0 0 1 22 12c0 2.176-.695 4.19-1.875 5.83c-1.707-3.651-3.781-7.03-6.667-9.965a28 28 0 0 1 5.033-3.472M12 2c1.675 0 3.254.412 4.641 1.14A29.5 29.5 0 0 0 12 6.483A29.5 29.5 0 0 0 7.359 3.14A9.96 9.96 0 0 1 12 2'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.formio-component-choosePlatform .form-check-inline.radio-selected .fa-xbox {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18px' height='18px' viewBox='0 0 24 24'%3E%3Cg fill='none'%3E%3Cpath d='m12.594 23.258l-.012.002l-.071.035l-.02.004l-.014-.004l-.071-.036q-.016-.004-.024.006l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.016-.018m.264-.113l-.014.002l-.184.093l-.01.01l-.003.011l.018.43l.005.012l.008.008l.201.092q.019.005.029-.008l.004-.014l-.034-.614q-.005-.019-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.003-.011l.018-.43l-.003-.012l-.01-.01z'/%3E%3Cpath fill='white' d='M12 9.235c2.907 2.946 4.956 6.4 6.668 10.217A9.96 9.96 0 0 1 12 22a9.96 9.96 0 0 1-6.668-2.548C7.044 15.635 9.092 12.181 12 9.235M5.509 4.393a28 28 0 0 1 5.033 3.472c-2.886 2.934-4.96 6.314-6.667 9.966A9.95 9.95 0 0 1 2 12a9.98 9.98 0 0 1 3.509-7.607m12.982 0A9.98 9.98 0 0 1 22 12c0 2.176-.695 4.19-1.875 5.83c-1.707-3.651-3.781-7.03-6.667-9.965a28 28 0 0 1 5.033-3.472M12 2c1.675 0 3.254.412 4.641 1.14A29.5 29.5 0 0 0 12 6.483A29.5 29.5 0 0 0 7.359 3.14A9.96 9.96 0 0 1 12 2'/%3E%3C/g%3E%3C/svg%3E");
+}
+.fa-windows {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18px' height='18px' viewBox='0 0 24 24'%3E%3Cpath fill='%23454c52' d='M2.75 7.189V2.865c0-.102 0-.115.115-.115h8.622c.128 0 .14 0 .14.128V11.5c0 .128 0 .128-.14.128H2.865c-.102 0-.115 0-.115-.116zM7.189 21.25H2.865c-.102 0-.115 0-.115-.116V12.59c0-.128 0-.128.128-.128h8.635c.102 0 .115 0 .115.115v8.57c0 .09 0 .103-.116.103zM21.25 7.189v4.31c0 .116 0 .116-.116.116h-8.557c-.102 0-.128 0-.128-.115V2.865c0-.09 0-.102.115-.102h8.48c.206 0 .206 0 .206.205zm-8.763 9.661v-4.273c0-.09 0-.115.103-.09h8.621c.026 0 0 .09 0 .142v8.518a.06.06 0 0 1-.017.06a.06.06 0 0 1-.06.017H12.54s-.09 0-.077-.09V16.85z'/%3E%3C/svg%3E");
+}
+
+.formio-component-choosePlatform .form-check-inline.radio-selected .fa-windows {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18px' height='18px' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M2.75 7.189V2.865c0-.102 0-.115.115-.115h8.622c.128 0 .14 0 .14.128V11.5c0 .128 0 .128-.14.128H2.865c-.102 0-.115 0-.115-.116zM7.189 21.25H2.865c-.102 0-.115 0-.115-.116V12.59c0-.128 0-.128.128-.128h8.635c.102 0 .115 0 .115.115v8.57c0 .09 0 .103-.116.103zM21.25 7.189v4.31c0 .116 0 .116-.116.116h-8.557c-.102 0-.128 0-.128-.115V2.865c0-.09 0-.102.115-.102h8.48c.206 0 .206 0 .206.205zm-8.763 9.661v-4.273c0-.09 0-.115.103-.09h8.621c.026 0 0 .09 0 .142v8.518a.06.06 0 0 1-.017.06a.06.06 0 0 1-.06.017H12.54s-.09 0-.077-.09V16.85z'/%3E%3C/svg%3E");
+}
+
+.choose-platform-radio-group .formio-radio-item,
+.radio-box-group .formio-radio-item,
+.choose-lobby-radio-group .formio-radio-item {
+  position: relative;
+  flex: 1;
+  max-width: 100px;
+  text-align: center;
+}
+
+.platform-label {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 6px;
+  background-color: white;
+  border: 1px solid #676e7629;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  text-align: center;
+}
+
+.choose-platform-radio-group .radio-selected .platform-label,
+.radio-box-group .radio-selected .platform-label {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+.platform-label:hover {
+  border: 1px solid var(--accent-color);
+}
+
+.weapon-radio-group .formio-choices {
+  max-width: 280px;
+
+  @media (max-width: 560px) {
+      max-width: 100%;
+  }
+}
+
+.choices__list.choices__list--dropdown.is-active {
+  border-radius: 0 0 6px 6px;
+  border: none;
+  box-shadow: 0 2px 5px 0 rgba(103, 110, 118, 0.08), 0 0 0 1px rgba(103, 110, 118, 0.16), 0 1px 1px 0 rgba(0, 0, 0, 0.12);
+}
+
+.choices__input.choices__input--cloned {
+    color: #454c52;
+}
+.choices__input.choices__input--cloned::placeholder {
+  color: #9ea5ad;
+}
+
+.formio-component-datetime .input-group .form-control.input {
+  border-radius: 8px 0 0 8px !important;
+}
+
+.input-group-text {
+    box-shadow: 0 2px 5px 0 rgba(103, 110, 118, 0.08), 0 0 0 1px rgba(103, 110, 118, 0.16), 0 1px 1px 0 rgba(0, 0, 0, 0.12);
+    padding: 10px 12px;
+    border: none;
+  }
+
+.input-group-prepend .input-group-text {
+  border-radius: 8px 0 0 8px;
+  margin-right: 2px;
+}
+
+.input-group-append .input-group-text {
+    border-radius: 0 8px 8px 0;
+    margin-left: 2px;
+  }
+
+.fa:before,
+[class*=" fa-"]:before,
+[class^="fa-"]:before {
+  display: inline-block;
+  font-family: bootstrap-icons !important;
+  font-style: normal;
+  font-weight: 400 !important;
+  font-variant: normal;
+  text-transform: none;
+  vertical-align: -0.125em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.fa-remove-circle:before,
+.fa-times-circle-o:before {
+  content: "";
+}
+
+.fa-calendar:before {
+  content: "";
+}
+
+.fa-question-circle:before {
+  content: "";
+}
+
+.choices__inner {
+  border-radius: 6px;
+}
+
+.is-open .choices__inner {
+    border-radius: 6px 6px 0 0 ;
+}
+
+.formio-button-remove-row {
+  display: flex;
+  align-items: center;
+  height: 42px;
+}
+
+.formio-component-datagrid .datagrid-table,
+.formio-component-datagrid .datagrid-table td,
+.formio-component-datagrid .datagrid-table th {
+  border-width: 1px !important;
+}
+
+.datagrid-table th {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.custom-number-wrapper .custom-content {
+    display: flex;
+    width: 18%;
+    box-shadow: 0 2px 5px rgba(103, 110, 118, 0.08), 0 1px 1px rgba(0, 0, 0, 0.12);
+    min-width: 17ch;
+    border: 1px solid #E5E7EA;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .custom-number-wrapper input.form-control::-webkit-outer-spin-button,
+  .custom-number-wrapper input.form-control::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  .custom-number-wrapper input.form-control {
+    -moz-appearance: textfield;
+  }
+
+  .custom-number-wrapper input.form-control {
+    text-align: center;
+    border-radius: 0;
+    box-shadow: none;
+    border-left: none;
+    border-right: none;
+  }
+
+  .custom-number-wrapper .btn {
+    background-color: #F6F7F9;
+    color: #676E76;
+    border: 1px solid #F6F7F9;
+    padding-inline: 16px;
+    border-radius: 0;
+  }
+  .custom-number-wrapper .btn:hover {
+    background-color: #F6F7F9;
+    border: 1px solid #F6F7F9;
+  }
+
+  .customDescription {
+    padding-bottom: 26px !important;
+    position: relative;
+
+    @media (max-width: 560px) {
+        padding-bottom: 44px !important;
+    }
+  }
+
+  .customDescription .form-check-inline.radio-selected input + span::after {
+    position: absolute;
+    content: "";
+    font-family: 'Britti-Sans-Light', sans-serif;
+    font-size: 14px;
+    left: 0;
+    bottom: 0;
+    /* bottom: 12px; */
+    color: #454c52;
+
+    @media (max-width: 560px) {
+        width: 100%;
+      text-align: center;
+    }
+  }
+
+  .customDescription .form-check-inline.radio-selected:nth-child(1) input + span::after {
+    content: "100-250 kills per game | 10-15 minutes. Choose HC Domination for more kills";
+  }
+  .customDescription .form-check-inline.radio-selected:nth-child(2) input + span::after {
+    content: "Up to 400 kills per game | 15-20 minutes";
+  }
+  .customDescription .form-check-inline.radio-selected:nth-child(3) input + span::after {
+    content: "Up to 100 kills per game | 15 minutes";
+  }
+
+  .custom-range-slider {
+    margin-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .custom-range-slider p {
+    margin: 0;
+  }
+
+  .custom-range-minMax {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .slider {
+    width: 100%;
+    height: 2px;
+    outline: none;
+    opacity: 0.8;
+    -webkit-transition: .2s;
+    transition: opacity .2s;
+  }
+  .slider:hover {
+    opacity: 1;
+  }
+
+  .formio-component-customrange.customLabel .col-form-label{
+    display: flex;
+    justify-content: space-between;
+  }
+  .formio-component-customrange.customLabel .col-form-label > span:last-child {
+    color: #53b483;
+  }
+
+  .formio-component-customrange.customLabel .col-form-label {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .formio-component-customnumber .col-form-label {
+    display: flex;
+    gap: 4px;
+  }
+
+/* #region dark theme */
+[data-theme="dark"] {
+  .card-body,
+  .card-title {
+    color: #fafafa;
+  }
+
+  .formio-form > .formio-component:not(:first-child)  {
+    border-top: 1px solid #383f45;
+    }
+
+    .form-check-input {
+        box-shadow: none;
+    }
+
+  .card {
+    background-color: #24292e !important;
+    border: 1px solid #383f45;
+  }
+
+  .formio-component-tabs .card {
+    border: none;
+    background-color: transparent !important;
+}
+
+  .border {
+    border-color: #454c52 !important;
+  }
+
+  .col-form-label {
+    color: inherit;
+  }
+
+  .text-muted {
+    color: #9ea5ad !important;
+  }
+
+  .form-control,
+  .form-control.selection {
+    background-color: #383f45;
+    color: #fafafa;
+    box-shadow: none;
+    border: none;
+  }
+
+  .card-header {
+    border-bottom: 1px solid #383f45;
+  }
+
+  .formio-component-tabs .nav-tabs .nav-link {
+    color: #9ea5ad;
+}
+
+  .nav-tabs .nav-link.active {
+    color: #fafafa;
+  }
+
+  .formio-form-group .datagrid-table th,
+  .formio-form-group .datagrid-table td {
+    background-color: #383f45;
+    color: #fafafa;
+  }
+
+  .table {
+    border-color: #454c52;
+  }
+
+  .table-striped > tbody > tr:nth-of-type(odd) > * {
+    background-color: #24292e;
+  }
+
+  .table > :not(caption) > * > * {
+    background-color: #383f45;
+    color: #fafafa;
+  }
+
+  .input-group-text {
+    background-color: #454c52;
+    color: #fafafa;
+    border: none;
+    box-shadow: none;
+  }
+
+  .choices__inner {
+    border-radius: 6px;
+    background-color: #282e32;
+    border-color: #383f45;
+  }
+
+  .choices__input {
+    background-color: inherit;
+  }
+  .customizationWrapper {
+    background: #17181b;
+    box-shadow: 0px 2px 5px 0px #676e7614;
+  }
+
+  .form-check-label {
+    color: #ffffff;
+  }
+
+  .formio-component-choosePlatform .form-check-inline,
+  .radio-box-group .form-check-inline,
+  .formio-component-chooseLobby .form-check-inline {
+    border: 1px solid #24292e;
+  }
+
+  .disount-radio-group {
+    border-bottom: 1px solid #24292e;
+  }
+
+  .choices__list--dropdown,
+  .choices__list--dropdown .choices__input {
+    color: #e0e0e0;
+    background-color: #383f45;
+  }
+
+  .choices__list.choices__list--dropdown {
+    border: 1px solid #454c52;
+    border-radius: 0 0 6px 6px;
+  }
+
+  .choices__item.is-selected,
+  .choices__list--dropdown .choices__item:hover,
+  .choices__list--dropdown .choices__item--selectable.is-highlighted,
+  .choices__list[aria-expanded] .choices__item--selectable.is-highlighted {
+    background-color: #454c52;
+  }
+
+  .form-check-input {
+    border: 1px solid #676e7629;
+  }
+
+  .form-control {
+    color: #fafafa;
+  }
+
+  .choices.form-group.formio-choices::after {
+    border-color: #9ea5ad transparent transparent transparent;
+  }
+  .choices.form-group.formio-choices.is-open::after {
+    border-color: transparent transparent #9ea5ad transparent;
+  }
+
+  .fa-playstation {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18px' height='18px' viewBox='0 0 24 24'%3E%3Cpath fill='%239EA5AD' d='M22.585 17.011c-.43.543-1.483.93-1.483.93l-7.832 2.817V18.68l5.764-2.057c.654-.234.754-.566.223-.74s-1.492-.125-2.147.111l-3.84 1.354v-2.155l.221-.076s1.11-.393 2.67-.566c1.561-.172 3.472.024 4.972.593c1.69.535 1.88 1.323 1.452 1.866m-8.57-3.537V8.162c0-.624-.115-1.198-.7-1.36c-.447-.144-.725.272-.725.895V21l-3.583-1.139V4c1.523.283 3.743.953 4.936 1.355c3.035 1.043 4.064 2.342 4.064 5.267c0 2.851-1.758 3.932-3.992 2.852m-11.583 4.99c-1.736-.49-2.025-1.51-1.234-2.097c.731-.542 1.975-.95 1.975-.95l5.138-1.83v2.086l-3.698 1.325c-.653.234-.753.566-.223.74c.532.175 1.493.125 2.147-.11l1.774-.644v1.865l-.354.06c-1.774.29-3.663.169-5.525-.445'/%3E%3C/svg%3E");
+  }
+  .fa-xbox {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18px' height='18px' viewBox='0 0 24 24'%3E%3Cg fill='none'%3E%3Cpath d='m12.594 23.258l-.012.002l-.071.035l-.02.004l-.014-.004l-.071-.036q-.016-.004-.024.006l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.016-.018m.264-.113l-.014.002l-.184.093l-.01.01l-.003.011l.018.43l.005.012l.008.008l.201.092q.019.005.029-.008l.004-.014l-.034-.614q-.005-.019-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.003-.011l.018-.43l-.003-.012l-.01-.01z'/%3E%3Cpath fill='%239EA5AD' d='M12 9.235c2.907 2.946 4.956 6.4 6.668 10.217A9.96 9.96 0 0 1 12 22a9.96 9.96 0 0 1-6.668-2.548C7.044 15.635 9.092 12.181 12 9.235M5.509 4.393a28 28 0 0 1 5.033 3.472c-2.886 2.934-4.96 6.314-6.667 9.966A9.95 9.95 0 0 1 2 12a9.98 9.98 0 0 1 3.509-7.607m12.982 0A9.98 9.98 0 0 1 22 12c0 2.176-.695 4.19-1.875 5.83c-1.707-3.651-3.781-7.03-6.667-9.965a28 28 0 0 1 5.033-3.472M12 2c1.675 0 3.254.412 4.641 1.14A29.5 29.5 0 0 0 12 6.483A29.5 29.5 0 0 0 7.359 3.14A9.96 9.96 0 0 1 12 2'/%3E%3C/g%3E%3C/svg%3E");
+  }
+  .fa-windows {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18px' height='18px' viewBox='0 0 24 24'%3E%3Cpath fill='%239EA5AD' d='M2.75 7.189V2.865c0-.102 0-.115.115-.115h8.622c.128 0 .14 0 .14.128V11.5c0 .128 0 .128-.14.128H2.865c-.102 0-.115 0-.115-.116zM7.189 21.25H2.865c-.102 0-.115 0-.115-.116V12.59c0-.128 0-.128.128-.128h8.635c.102 0 .115 0 .115.115v8.57c0 .09 0 .103-.116.103zM21.25 7.189v4.31c0 .116 0 .116-.116.116h-8.557c-.102 0-.128 0-.128-.115V2.865c0-.09 0-.102.115-.102h8.48c.206 0 .206 0 .206.205zm-8.763 9.661v-4.273c0-.09 0-.115.103-.09h8.621c.026 0 0 .09 0 .142v8.518a.06.06 0 0 1-.017.06a.06.06 0 0 1-.06.017H12.54s-.09 0-.077-.09V16.85z'/%3E%3C/svg%3E");
+  }
+
+  .list-group-item {
+    background-color: #383f45;
+    border-color: #676e7629;
+  }
+
+  .table .form-control {
+    border: 1px solid #9ea5ad;
+  }
+
+  .formio-component-datagrid .datagrid-table,
+  .formio-component-datagrid .datagrid-table td,
+  .formio-component-datagrid .datagrid-table th {
+    border: 1px solid #9ea5ad !important;
+  }
+
+  .choices__list.choices__list--dropdown.is-active {
+    border: 1px solid #676e7629;
+    box-shadow: none;
+  }
+
+  .custom-number-wrapper .btn {
+    background-color: #454c52;
+    color: #fafafa;
+    border: #454c52;
+  }
+  .custom-number-wrapper .btn:hover {
+    color: var(--accent-color);
+  }
+
+  .custom-number-wrapper .custom-content {
+    border: 1px solid #383f45;
+  }
+
+  .customDescription .form-check-inline.radio-selected input + span::after {
+    color: #fafafa;
+  }
+
+  .input-group-prepend .input-group-text {
+    margin-right: 1px;
+  }
+}
+
+/* #endregion */

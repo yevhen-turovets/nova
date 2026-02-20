@@ -1,0 +1,82 @@
+.stepProgressContainer {
+  padding: 30px 30px 0 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.circle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+
+  border: 1px solid #e5e7ea;
+
+  background-color: white;
+
+  color: var(--accent-color);
+
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+}
+
+.active {
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+}
+
+.title {
+  color: var(--accent-color);
+
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  text-align: center;
+}
+
+.line {
+  width: 32px;
+  height: 2px;
+  margin: 0 12px;
+
+  background-color: #e5e7ea;
+}
+
+[data-theme="dark"] {
+  .circle {
+    border: 1px solid #555555;
+    background-color: #3a3a3a;
+    color: #888888;
+  }
+
+  .active {
+    background-color: var(--accent-color);
+    color: #ffffff;
+    border: 1px solid var(--accent-color);
+    box-shadow: 0 0 10px var(--accent-color-50); 
+
+    /* box-shadow: 0 0 10px rgba(12, 82, 233, 0.5); */
+  }
+
+  .title {
+    color: #e0e0e0;
+  }
+
+  .line {
+    background-color: #555555;
+  }
+}
